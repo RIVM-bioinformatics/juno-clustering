@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.8](https://github.com/RIVM-bioinformatics/juno-clustering/compare/v0.1.7...v0.1.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* update juno lib in yaml and pin numpy ([cb2aa15](https://github.com/RIVM-bioinformatics/juno-clustering/commit/cb2aa15fa206d37a343c217f690c4ec88cdc33a0))
+
 ## [0.1.7](https://github.com/RIVM-bioinformatics/juno-clustering/compare/v0.1.6...v0.1.7) (2026-08-06)
 
 
